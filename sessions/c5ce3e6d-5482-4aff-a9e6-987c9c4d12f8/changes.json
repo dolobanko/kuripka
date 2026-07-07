@@ -1,30 +1,5 @@
 {
   "version": 2,
   "sessionId": "c5ce3e6d-5482-4aff-a9e6-987c9c4d12f8",
-  "changes": [
-    {
-      "promptIndex": 1,
-      "promptText": "create a file and add 5 random rows",
-      "filesChanged": [
-        "random-rows.txt"
-      ],
-      "diff": "diff --git a/random-rows.txt b/random-rows.txt\nnew file mode 100644\nindex 0000000..8c2cc59\n--- /dev/null\n+++ b/random-rows.txt\n@@ -0,0 +1,5 @@\n+amber-42 river cactus\n+pixel-17 orbit linen\n+cedar-88 prism harbor\n+violet-03 engine maple\n+quartz-56 meadow signal",
-      "editsJson": "{\"promptIndex\":0,\"promptText\":\"create a file and add 5 random rows\",\"agent\":\"codex\",\"edits\":[{\"file\":\"random-rows.txt\",\"op\":\"create\",\"oldContent\":\"\",\"newContent\":\"amber-42 river cactus\\npixel-17 orbit linen\\ncedar-88 prism harbor\\nviolet-03 engine maple\\nquartz-56 meadow signal\",\"source\":\"tool_call\",\"oldStart\":1,\"newStart\":1}],\"commits\":[]}",
-      "uncommittedDiff": "diff --git a/random-rows.txt b/random-rows.txt\nnew file mode 100644\nindex 0000000..8c2cc59\n--- /dev/null\n+++ b/random-rows.txt\n@@ -0,0 +1,5 @@\n+amber-42 river cactus\n+pixel-17 orbit linen\n+cedar-88 prism harbor\n+violet-03 engine maple\n+quartz-56 meadow signal",
-      "commitSha": "c97f92e315316684fb307ea1bfc77d00c9040506",
-      "treeSha": "36e84562a341b92a7ee95441dee8b663907a7d92"
-    },
-    {
-      "promptIndex": 2,
-      "promptText": "remove 1 (any) and add 2 more rows",
-      "filesChanged": [
-        "random-rows.txt"
-      ],
-      "diff": "diff --git a/random-rows.txt b/random-rows.txt\nindex 8c2cc59..20179f5 100644\n--- a/random-rows.txt\n+++ b/random-rows.txt\n@@ -1,5 +1,6 @@\n-amber-42 river cactus\n pixel-17 orbit linen\n cedar-88 prism harbor\n violet-03 engine maple\n quartz-56 meadow signal\n+ember-29 canyon silver\n+nova-71 forest copper",
-      "editsJson": "{\"promptIndex\":1,\"promptText\":\"remove 1 (any) and add 2 more rows\",\"agent\":\"codex\",\"edits\":[{\"file\":\"random-rows.txt\",\"op\":\"edit\",\"oldContent\":\"amber-42 river cactus\\npixel-17 orbit linen\\ncedar-88 prism harbor\\nviolet-03 engine maple\\nquartz-56 meadow signal\",\"newContent\":\"pixel-17 orbit linen\\ncedar-88 prism harbor\\nviolet-03 engine maple\\nquartz-56 meadow signal\\nember-29 canyon silver\\nnova-71 forest copper\",\"source\":\"tool_call\",\"oldStart\":1,\"newStart\":1}],\"commits\":[]}",
-      "uncommittedDiff": "diff --git a/random-rows.txt b/random-rows.txt\nindex 8c2cc59..20179f5 100644\n--- a/random-rows.txt\n+++ b/random-rows.txt\n@@ -1,5 +1,6 @@\n-amber-42 river cactus\n pixel-17 orbit linen\n cedar-88 prism harbor\n violet-03 engine maple\n quartz-56 meadow signal\n+ember-29 canyon silver\n+nova-71 forest copper",
-      "commitSha": "c97f92e315316684fb307ea1bfc77d00c9040506",
-      "treeSha": "36e84562a341b92a7ee95441dee8b663907a7d92"
-    }
-  ]
+  "changes": []
 }
