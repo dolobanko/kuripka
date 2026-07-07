@@ -1,0 +1,44 @@
+{
+  "origin": {
+    "version": 1,
+    "sessionId": "c5ce3e6d-5482-4aff-a9e6-987c9c4d12f8",
+    "model": "gpt-5.5",
+    "agent": "codex",
+    "promptCount": 3,
+    "promptSummary": "add 3 more and commit",
+    "fullPrompt": "add 3 more and commit",
+    "prompts": [
+      {
+        "index": 0,
+        "text": "create a file and add 5 random rows",
+        "agent": "codex",
+        "model": "gpt-5.5",
+        "files": [
+          "random-rows.txt"
+        ]
+      },
+      {
+        "index": 1,
+        "text": "remove 1 (any) and add 2 more rows",
+        "agent": "codex",
+        "model": "gpt-5.5",
+        "files": [
+          "random-rows.txt"
+        ]
+      },
+      {
+        "index": 2,
+        "text": "add 3 more and commit",
+        "agent": "codex",
+        "model": "gpt-5.5"
+      }
+    ],
+    "tokensUsed": 0,
+    "costUsd": 0,
+    "durationMs": 0,
+    "linesAdded": 9,
+    "linesRemoved": 0,
+    "originUrl": "https://getorigin.io/sessions/c5ce3e6d-5482-4aff-a9e6-987c9c4d12f8",
+    "timestamp": "2026-07-07T02:51:30.703Z"
+  }
+}
