@@ -32,8 +32,19 @@
       ],
       "diff": "diff --git a/random-rows.txt b/random-rows.txt\nindex 20179f5..5662597 100644\n--- a/random-rows.txt\n+++ b/random-rows.txt\n@@ -1,6 +1,9 @@\n pixel-17 orbit linen\n cedar-88 prism harbor\n violet-03 engine maple\n quartz-56 meadow signal\n ember-29 canyon silver\n nova-71 forest copper\n+opal-14 thunder willow\n+brass-62 glacier comet\n+sunset-35 velvet delta",
       "editsJson": "{\"promptIndex\":2,\"promptText\":\"add 3 more and commit\",\"agent\":\"codex\",\"edits\":[{\"file\":\"random-rows.txt\",\"op\":\"edit\",\"oldContent\":\"ember-29 canyon silver\\nnova-71 forest copper\",\"newContent\":\"ember-29 canyon silver\\nnova-71 forest copper\\nopal-14 thunder willow\\nbrass-62 glacier comet\\nsunset-35 velvet delta\",\"source\":\"tool_call\",\"oldStart\":5,\"newStart\":5}],\"commits\":[]}",
+      "commitSha": "a4f2c8ce1749fd295790fa7b14914e5cd5d693e7"
+    },
+    {
+      "promptIndex": 4,
+      "promptText": "now add 3 more rows dont commit",
+      "filesChanged": [
+        "random-rows.txt"
+      ],
+      "diff": "diff --git a/random-rows.txt b/random-rows.txt\nindex 5662597..8e768e8 100644\n--- a/random-rows.txt\n+++ b/random-rows.txt\n@@ -1,9 +1,12 @@\n pixel-17 orbit linen\n cedar-88 prism harbor\n violet-03 engine maple\n quartz-56 meadow signal\n ember-29 canyon silver\n nova-71 forest copper\n opal-14 thunder willow\n brass-62 glacier comet\n sunset-35 velvet delta\n+indigo-91 marble ash\n+copper-27 valley frost\n+plum-48 lantern creek",
+      "editsJson": "{\"promptIndex\":3,\"promptText\":\"now add 3 more rows dont commit\",\"agent\":\"codex\",\"edits\":[{\"file\":\"random-rows.txt\",\"op\":\"edit\",\"oldContent\":\"opal-14 thunder willow\\nbrass-62 glacier comet\\nsunset-35 velvet delta\",\"newContent\":\"opal-14 thunder willow\\nbrass-62 glacier comet\\nsunset-35 velvet delta\\nindigo-91 marble ash\\ncopper-27 valley frost\\nplum-48 lantern creek\",\"source\":\"tool_call\",\"oldStart\":7,\"newStart\":7}],\"commits\":[]}",
+      "uncommittedDiff": "diff --git a/random-rows.txt b/random-rows.txt\nindex 5662597..8e768e8 100644\n--- a/random-rows.txt\n+++ b/random-rows.txt\n@@ -1,9 +1,12 @@\n pixel-17 orbit linen\n cedar-88 prism harbor\n violet-03 engine maple\n quartz-56 meadow signal\n ember-29 canyon silver\n nova-71 forest copper\n opal-14 thunder willow\n brass-62 glacier comet\n sunset-35 velvet delta\n+indigo-91 marble ash\n+copper-27 valley frost\n+plum-48 lantern creek",
       "commitSha": "a4f2c8ce1749fd295790fa7b14914e5cd5d693e7",
-      "treeSha": "de680a210624892f786f3f74970e0fd43ae3c67d"
+      "treeSha": "55431bd3e36943715e90844a52f7c0aeff13e982"
     }
   ]
 }
