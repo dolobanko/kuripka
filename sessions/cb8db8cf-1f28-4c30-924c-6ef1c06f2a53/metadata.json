@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "sessionId": "cb8db8cf-1f28-4c30-924c-6ef1c06f2a53",
+  "model": "composer-2.5-fast",
+  "startedAt": "2026-07-08T14:07:32.157Z",
+  "endedAt": "2026-07-08T14:07:32.755Z",
+  "durationMs": 557,
+  "status": "running",
+  "tokens": {
+    "total": 0,
+    "input": 0,
+    "output": 0
+  },
+  "cost": {
+    "usd": 0
+  },
+  "toolCalls": 11,
+  "lines": {
+    "added": 0,
+    "removed": 0
+  },
+  "filesChanged": [
+    "bubba"
+  ],
+  "git": {
+    "branch": "main",
+    "headBefore": "2f1f982511fee9f35ec5df33cdad5388c06aa327",
+    "headAfter": "2f1f982511fee9f35ec5df33cdad5388c06aa327",
+    "commitShas": []
+  },
+  "summary": "Added 2 new rows to `bubba`:\n- A bicycle leaned against the fence, missing one pedal.\n- The old clock in the kitchen still ran five minutes fast.\n\nCommitted as `2f1f982` — **Add bubba file with random text rows.**\n\nThe file now has 10 rows. Your branch is 3 commits ahead of `origin/main`. `AGENTS.md` is still untracked and was not included in this commit.\n\n[REDACTED]",
+  "originUrl": "https://getorigin.io/sessions/cb8db8cf-1f28-4c30-924c-6ef1c06f2a53"
+}
