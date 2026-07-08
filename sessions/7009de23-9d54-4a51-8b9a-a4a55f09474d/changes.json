@@ -9,6 +9,7 @@
         "bubba"
       ],
       "diff": "diff --git a/bubba b/bubba\nnew file mode 100644\nindex 0000000..e142449\n--- /dev/null\n+++ b/bubba\n@@ -0,0 +1,10 @@\n+A cat named Whiskers refused to eat anything but tuna.\n+Seventeen balloons floated away into the purple sky.\n+Nobody expected the toaster to start playing jazz.\n+Rain tapped softly against the window all afternoon.\n+The lighthouse keeper hummed a tune nobody recognized.\n+Three squirrels debated politics on the fence at dawn.\n+A forgotten umbrella waited patiently in the hallway.\n+Steam rose from the coffee cup like a tiny ghost.\n+A bicycle leaned against the fence, missing one pedal.\n+The old clock in the kitchen still ran five minutes fast.",
+      "editsJson": "{\"promptIndex\":0,\"promptText\":\"<timestamp>Tuesday, Jul 7, 2026, 9:37 PM (UTC-4)</timestamp>\\n<user_query>\\ncheck if there are any uncomited changes here\\n</user_query>\",\"agent\":\"cursor\",\"edits\":[],\"commits\":[]}",
       "commitSha": "2f1f982511fee9f35ec5df33cdad5388c06aa327"
     },
     {
@@ -18,6 +19,7 @@
         "bubba"
       ],
       "diff": "diff --git a/Documents/kuripka/bubba b/Documents/kuripka/bubba\n--- /dev/null\n+++ b/Documents/kuripka/bubba\n@@ @@\n+",
+      "editsJson": "{\"promptIndex\":1,\"promptText\":\"<timestamp>Tuesday, Jul 7, 2026, 9:38 PM (UTC-4)</timestamp>\\n<user_query>\\ncreate 1 file call it bubba with 5 rows with random text\\n</user_query>\",\"agent\":\"cursor\",\"edits\":[{\"file\":\"bubba\",\"op\":\"write\",\"newContent\":\"\",\"source\":\"tool_call\",\"commitSha\":\"2f1f982511fee9f35ec5df33cdad5388c06aa327\",\"backfillSource\":\"skipped-later-rewrite\",\"oldStart\":1,\"newStart\":1}],\"commits\":[\"2f1f982511fee9f35ec5df33cdad5388c06aa327\"]}",
       "commitSha": "2f1f982511fee9f35ec5df33cdad5388c06aa327"
     },
     {
@@ -27,6 +29,7 @@
         "bubba"
       ],
       "diff": "diff --git a/Documents/kuripka/bubba b/Documents/kuripka/bubba\n--- /dev/null\n+++ b/Documents/kuripka/bubba\n@@ @@\n+",
+      "editsJson": "{\"promptIndex\":2,\"promptText\":\"<timestamp>Tuesday, Jul 7, 2026, 9:39 PM (UTC-4)</timestamp>\\n<user_query>\\nremove 1 and add 4 rows\\n</user_query>\",\"agent\":\"cursor\",\"edits\":[{\"file\":\"bubba\",\"op\":\"write\",\"newContent\":\"A cat named Whiskers refused to eat anything but tuna.\\nSeventeen balloons floated away into the purple sky.\\nNobody expected the toaster to start playing jazz.\\nRain tapped softly against the window all afternoon.\\nThe lighthouse keeper hummed a tune nobody recognized.\\nThree squirrels debated politics on the fence at dawn.\\nA forgotten umbrella waited patiently in the hallway.\\nSteam rose from the coffee cup like a tiny ghost.\\n\",\"source\":\"tool_call\",\"commitSha\":\"2f1f982511fee9f35ec5df33cdad5388c06aa327\",\"backfillSource\":\"commit-blob+reversed-1\",\"oldStart\":1,\"newStart\":1}],\"commits\":[\"2f1f982511fee9f35ec5df33cdad5388c06aa327\"]}",
       "commitSha": "2f1f982511fee9f35ec5df33cdad5388c06aa327"
     },
     {
@@ -36,6 +39,7 @@
         "bubba"
       ],
       "diff": "diff --git a/bubba b/bubba\nnew file mode 100644\nindex 0000000..e142449\n--- /dev/null\n+++ b/bubba\n@@ -0,0 +1,10 @@\n+A cat named Whiskers refused to eat anything but tuna.\n+Seventeen balloons floated away into the purple sky.\n+Nobody expected the toaster to start playing jazz.\n+Rain tapped softly against the window all afternoon.\n+The lighthouse keeper hummed a tune nobody recognized.\n+Three squirrels debated politics on the fence at dawn.\n+A forgotten umbrella waited patiently in the hallway.\n+Steam rose from the coffee cup like a tiny ghost.\n+A bicycle leaned against the fence, missing one pedal.\n+The old clock in the kitchen still ran five minutes fast.",
+      "editsJson": "{\"promptIndex\":3,\"promptText\":\"<timestamp>Tuesday, Jul 7, 2026, 9:39 PM (UTC-4)</timestamp>\\n<user_query>\\nadd 2 more changes and commit\\n</user_query>\",\"agent\":\"cursor\",\"edits\":[{\"file\":\"bubba\",\"op\":\"edit\",\"oldContent\":\"Steam rose from the coffee cup like a tiny ghost.\\n\",\"newContent\":\"Steam rose from the coffee cup like a tiny ghost.\\nA bicycle leaned against the fence, missing one pedal.\\nThe old clock in the kitchen still ran five minutes fast.\\n\",\"source\":\"tool_call\",\"commitSha\":\"2f1f982511fee9f35ec5df33cdad5388c06aa327\",\"oldStart\":8,\"newStart\":8}],\"commits\":[\"2f1f982511fee9f35ec5df33cdad5388c06aa327\"]}",
       "commitSha": "2f1f982511fee9f35ec5df33cdad5388c06aa327"
     }
   ]
