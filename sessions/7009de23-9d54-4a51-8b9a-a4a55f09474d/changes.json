@@ -19,7 +19,17 @@
         "bubba"
       ],
       "diff": "diff --git a/Documents/kuripka/bubba b/Documents/kuripka/bubba\n--- /dev/null\n+++ b/Documents/kuripka/bubba\n@@ @@\n+",
-      "editsJson": "{\"promptIndex\":1,\"promptText\":\"<timestamp>Tuesday, Jul 7, 2026, 9:38 PM (UTC-4)</timestamp>\\n<user_query>\\ncreate 1 file call it bubba with 5 rows with random text\\n</user_query>\",\"agent\":\"cursor\",\"edits\":[{\"file\":\"bubba\",\"op\":\"write\",\"newContent\":\"The moonlight danced across the old wooden porch.\\nA cat named Whiskers refused to eat anything but tuna.\\nSeventeen balloons floated away into the purple sky.\\nNobody expected the toaster to start playing jazz.\\nRain tapped softly against the window all afternoon.\\n\",\"source\":\"tool_call\",\"backfillSource\":\"live-file\",\"oldStart\":1,\"newStart\":1}],\"commits\":[]}",
+      "editsJson": "{\"promptIndex\":1,\"promptText\":\"<timestamp>Tuesday, Jul 7, 2026, 9:38 PM (UTC-4)</timestamp>\\n<user_query>\\ncreate 1 file call it bubba with 5 rows with random text\\n</user_query>\",\"agent\":\"cursor\",\"edits\":[{\"file\":\"bubba\",\"op\":\"write\",\"newContent\":\"\",\"source\":\"tool_call\",\"backfillSource\":\"skipped-later-rewrite\",\"oldStart\":1,\"newStart\":1}],\"commits\":[]}",
+      "commitSha": "b86c2cd7977c5936a62a8033e7790195fddbf79c"
+    },
+    {
+      "promptIndex": 3,
+      "promptText": "remove 1 and add 4 rows",
+      "filesChanged": [
+        "bubba"
+      ],
+      "diff": "diff --git a/Documents/kuripka/bubba b/Documents/kuripka/bubba\n--- /dev/null\n+++ b/Documents/kuripka/bubba\n@@ @@\n+",
+      "editsJson": "{\"promptIndex\":2,\"promptText\":\"<timestamp>Tuesday, Jul 7, 2026, 9:39 PM (UTC-4)</timestamp>\\n<user_query>\\nremove 1 and add 4 rows\\n</user_query>\",\"agent\":\"cursor\",\"edits\":[{\"file\":\"bubba\",\"op\":\"write\",\"newContent\":\"A cat named Whiskers refused to eat anything but tuna.\\nSeventeen balloons floated away into the purple sky.\\nNobody expected the toaster to start playing jazz.\\nRain tapped softly against the window all afternoon.\\nThe lighthouse keeper hummed a tune nobody recognized.\\nThree squirrels debated politics on the fence at dawn.\\nA forgotten umbrella waited patiently in the hallway.\\nSteam rose from the coffee cup like a tiny ghost.\\n\",\"source\":\"tool_call\",\"backfillSource\":\"live-file\",\"oldStart\":1,\"newStart\":1}],\"commits\":[]}",
       "commitSha": "b86c2cd7977c5936a62a8033e7790195fddbf79c"
     }
   ]
