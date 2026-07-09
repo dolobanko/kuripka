@@ -6,11 +6,22 @@
       "promptIndex": 1,
       "promptText": "create a file called pipiska with 10 text rows in it",
       "filesChanged": [
-        "bubba"
+        "pipiska"
       ],
-      "diff": "diff --git a/bubba b/bubba\nnew file mode 100644\nindex 0000000..e142449\n--- /dev/null\n+++ b/bubba\n@@ -0,0 +1,10 @@\n+A cat named Whiskers refused to eat anything but tuna.\n+Seventeen balloons floated away into the purple sky.\n+Nobody expected the toaster to start playing jazz.\n+Rain tapped softly against the window all afternoon.\n+The lighthouse keeper hummed a tune nobody recognized.\n+Three squirrels debated politics on the fence at dawn.\n+A forgotten umbrella waited patiently in the hallway.\n+Steam rose from the coffee cup like a tiny ghost.\n+A bicycle leaned against the fence, missing one pedal.\n+The old clock in the kitchen still ran five minutes fast.",
+      "diff": "diff --git a/pipiska b/pipiska\nnew file mode 100644\nindex 0000000..5449ef7\n--- /dev/null\n+++ b/pipiska\n@@ -0,0 +1,10 @@\n+row 1\n+row 2\n+row 3\n+row 4\n+row 5\n+row 6\n+row 7\n+row 8\n+row 9\n+row 10",
       "editsJson": "{\"promptIndex\":0,\"promptText\":\"create a file called pipiska with 10 text rows in it\",\"agent\":\"codex\",\"edits\":[{\"file\":\"pipiska\",\"op\":\"create\",\"oldContent\":\"\",\"newContent\":\"row 1\\nrow 2\\nrow 3\\nrow 4\\nrow 5\\nrow 6\\nrow 7\\nrow 8\\nrow 9\\nrow 10\",\"source\":\"tool_call\",\"oldStart\":1,\"newStart\":1}],\"commits\":[]}",
       "uncommittedDiff": "diff --git a/pipiska b/pipiska\nnew file mode 100644\nindex 0000000..5449ef7\n--- /dev/null\n+++ b/pipiska\n@@ -0,0 +1,10 @@\n+row 1\n+row 2\n+row 3\n+row 4\n+row 5\n+row 6\n+row 7\n+row 8\n+row 9\n+row 10",
+      "commitSha": "2f1f982511fee9f35ec5df33cdad5388c06aa327"
+    },
+    {
+      "promptIndex": 2,
+      "promptText": "remove 1 line and add 5 more",
+      "filesChanged": [
+        "pipiska"
+      ],
+      "diff": "diff --git a/pipiska b/pipiska\nindex 5449ef7..6d96449 100644\n--- a/pipiska\n+++ b/pipiska\n@@ -1,10 +1,14 @@\n-row 1\n row 2\n row 3\n row 4\n row 5\n row 6\n row 7\n row 8\n row 9\n row 10\n+row 11\n+row 12\n+row 13\n+row 14\n+row 15",
+      "editsJson": "{\"promptIndex\":1,\"promptText\":\"remove 1 line and add 5 more\",\"agent\":\"codex\",\"edits\":[{\"file\":\"pipiska\",\"op\":\"edit\",\"oldContent\":\"row 1\\nrow 2\\nrow 3\\nrow 4\\nrow 5\\nrow 6\\nrow 7\\nrow 8\\nrow 9\\nrow 10\",\"newContent\":\"row 2\\nrow 3\\nrow 4\\nrow 5\\nrow 6\\nrow 7\\nrow 8\\nrow 9\\nrow 10\\nrow 11\\nrow 12\\nrow 13\\nrow 14\\nrow 15\",\"source\":\"tool_call\",\"oldStart\":1,\"newStart\":1}],\"commits\":[]}",
+      "uncommittedDiff": "diff --git a/pipiska b/pipiska\nindex 5449ef7..6d96449 100644\n--- a/pipiska\n+++ b/pipiska\n@@ -1,10 +1,14 @@\n-row 1\n row 2\n row 3\n row 4\n row 5\n row 6\n row 7\n row 8\n row 9\n row 10\n+row 11\n+row 12\n+row 13\n+row 14\n+row 15",
       "commitSha": "2f1f982511fee9f35ec5df33cdad5388c06aa327",
       "treeSha": "5d8d22851a903ec942b504a41c22b1cd9ecff480"
     }
