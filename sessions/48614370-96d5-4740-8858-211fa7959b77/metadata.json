@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sessionId": "48614370-96d5-4740-8858-211fa7959b77",
+  "model": "gpt-5.5",
+  "startedAt": "2026-07-09T01:10:10.839Z",
+  "endedAt": "2026-07-09T01:10:22.897Z",
+  "durationMs": 12033,
+  "status": "running",
+  "tokens": {
+    "total": 44210,
+    "input": 5480,
+    "output": 202
+  },
+  "cost": {
+    "usd": 0.0527
+  },
+  "toolCalls": 1,
+  "lines": {
+    "added": 10,
+    "removed": 0
+  },
+  "filesChanged": [],
+  "git": {
+    "branch": "main",
+    "headBefore": "8f29692d6d36ee58b6a2a0fb7c343ea7c06b8cfb",
+    "headAfter": "2f1f982511fee9f35ec5df33cdad5388c06aa327",
+    "commitShas": []
+  },
+  "summary": "",
+  "originUrl": "https://getorigin.io/sessions/48614370-96d5-4740-8858-211fa7959b77"
+}
