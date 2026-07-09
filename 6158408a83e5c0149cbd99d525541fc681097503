@@ -1,0 +1,47 @@
+{
+  "origin": {
+    "version": 1,
+    "sessionId": "48614370-96d5-4740-8858-211fa7959b77",
+    "model": "gpt-5.5",
+    "agent": "codex",
+    "promptCount": 3,
+    "promptSummary": "add 4 more and commit",
+    "fullPrompt": "add 4 more and commit",
+    "prompts": [
+      {
+        "index": 0,
+        "text": "create a file called pipiska with 10 text rows in it",
+        "agent": "codex",
+        "model": "gpt-5.5",
+        "files": [
+          "pipiska"
+        ],
+        "editsJson": "{\"promptIndex\":0,\"promptText\":\"create a file called pipiska with 10 text rows in it\",\"agent\":\"codex\",\"edits\":[{\"file\":\"pipiska\",\"op\":\"create\",\"oldContent\":\"\",\"newContent\":\"row 1\\nrow 2\\nrow 3\\nrow 4\\nrow 5\\nrow 6\\nrow 7\\nrow 8\\nrow 9\\nrow 10\",\"source\":\"tool_call\",\"oldStart\":1,\"newStart\":1}],\"commits\":[]}"
+      },
+      {
+        "index": 1,
+        "text": "remove 1 line and add 5 more",
+        "agent": "codex",
+        "model": "gpt-5.5",
+        "files": [
+          "pipiska"
+        ],
+        "editsJson": "{\"promptIndex\":1,\"promptText\":\"remove 1 line and add 5 more\",\"agent\":\"codex\",\"edits\":[{\"file\":\"pipiska\",\"op\":\"edit\",\"oldContent\":\"row 1\\nrow 2\\nrow 3\\nrow 4\\nrow 5\\nrow 6\\nrow 7\\nrow 8\\nrow 9\\nrow 10\",\"newContent\":\"row 2\\nrow 3\\nrow 4\\nrow 5\\nrow 6\\nrow 7\\nrow 8\\nrow 9\\nrow 10\\nrow 11\\nrow 12\\nrow 13\\nrow 14\\nrow 15\",\"source\":\"tool_call\",\"oldStart\":1,\"newStart\":1}],\"commits\":[]}"
+      },
+      {
+        "index": 2,
+        "text": "add 4 more and commit",
+        "agent": "codex",
+        "model": "gpt-5.5",
+        "editsJson": "{\"promptIndex\":2,\"promptText\":\"add 4 more and commit\",\"agent\":\"codex\",\"edits\":[{\"file\":\"pipiska\",\"op\":\"edit\",\"oldContent\":\"row 12\\nrow 13\\nrow 14\\nrow 15\",\"newContent\":\"row 12\\nrow 13\\nrow 14\\nrow 15\\nrow 16\\nrow 17\\nrow 18\\nrow 19\",\"source\":\"tool_call\",\"commitSha\":\"6158408a83e5c0149cbd99d525541fc681097503\",\"oldStart\":11,\"newStart\":11}],\"commits\":[\"6158408a83e5c0149cbd99d525541fc681097503\"]}"
+      }
+    ],
+    "tokensUsed": 245166,
+    "costUsd": 0.255,
+    "durationMs": 84188,
+    "linesAdded": 4,
+    "linesRemoved": 0,
+    "originUrl": "https://getorigin.io/sessions/48614370-96d5-4740-8858-211fa7959b77",
+    "timestamp": "2026-07-09T01:11:36.225Z"
+  }
+}
